@@ -18,7 +18,7 @@
   <a href="https://x.com/Jack_OuCJ">X</a>
 </p>
 
-### Hi, I'm Jack · 欧聪杰
+### Hi, I'm Jack Ou
 
 AI Full-Stack Engineer based in Shenzhen. I work across **Python backends, TypeScript interfaces, and agent workflows**, from the first design to deployment and debugging.
 
